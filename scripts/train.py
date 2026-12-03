@@ -3,7 +3,7 @@ Etape 3 - Entrainement.
 
 Trois modes, du plus leger au plus lourd :
 
-  1) CPU / laptop (ton cas)  -> modele custom nano + imgsz 416
+  1) CPU / laptop   -> modele custom nano + imgsz 416
      python scripts/train.py --cpu
 
   2) Colab / Kaggle (T4)     -> yolov8n pre-entraine + imgsz 640
